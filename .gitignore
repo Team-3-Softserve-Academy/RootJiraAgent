@@ -1,0 +1,7 @@
+.env
+.venv/
+venv/
+ENV/
+env/
+data.txt
+data.json
