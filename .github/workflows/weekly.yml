@@ -1,7 +1,6 @@
 name: Jira AI agent - weekly report
 on:
-  schedule:
-    - cron: '20 7 * * 1'
+  # Triggered at 09:20 Kyiv time (Monday) by an external scheduler via the GitHub API
   workflow_dispatch:
 
 jobs:
